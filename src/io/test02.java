@@ -21,7 +21,7 @@ public class test02 {
         //fos.write(98);//b
         byte[] bytes = {97,98,99,100,101};
         //fos.write(bytes);//一次写一个字节数组数据
-        fos.write(bytes,1,3);//一次写一个字节数组数据的部分数据
+        fos.write(bytes,0,5);//一次写一个字节数组数据的部分数据
         //释放资源
         fos.close();
 
