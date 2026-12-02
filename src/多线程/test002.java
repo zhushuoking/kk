@@ -11,11 +11,14 @@ public class test002 {
         MyRun my = new MyRun();//创建类对象表示要运行的任务
         Thread t0 = new Thread(my);//创建线程对象，把类对象传进去表示要让线程跑的任务
         Thread t1 = new Thread(my);//创建第二个线程参数还是my表示是同一个任务
+
+
+        //给线程设置名字
         t0.setName("线程1：");
         t1.setName("线程2：");
         t0.start();//启动线程
         t1.start();//启动线程
-        //给线程设置名字
+
 
 
 
