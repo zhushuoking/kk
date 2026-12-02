@@ -7,5 +7,8 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="commons-io-2.22.0" level="project" />
+    <orderEntry type="library" name="hutool-core-5.8.47" level="project" />
+    <orderEntry type="library" name="hutool-http-5.8.47" level="project" />
   </component>
 </module>

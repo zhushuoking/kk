@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="hutool-http-5.8.47">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/hutool-http-5.8.47.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
