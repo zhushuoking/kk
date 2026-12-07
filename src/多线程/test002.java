@@ -16,8 +16,12 @@ public class test002 {
         //给线程设置名字
         t0.setName("线程1：");
         t1.setName("线程2：");
-        t0.start();//启动线程
-        t1.start();//启动线程
+        int priority = t0.getPriority();
+        t0.setPriority(2);//优先级最小为1
+        t1.setPriority(10);//优先级最大为10
+        t0.start();
+        t1.start();
+        //System.out.println("线程1的优先级是："+priority);//默认优先级为5
 
 
 
