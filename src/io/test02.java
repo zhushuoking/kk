@@ -5,7 +5,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /*字符的写入操作*/
-public class test02 {
+public class test02_write_bytes {
     public static void main(String[] args) throws IOException {
         /*
         * void write(int b) 一次写一个字节数据

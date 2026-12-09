@@ -18,13 +18,13 @@ test 系列是课堂示例，practice 系列是课后练习。
 | `io_02` | 缓冲流 | 字节缓冲流拷贝文件等 |
 | `io_03` | 转换流 | 字节流和字符流转换的桥梁（刚开始学） |
 | `io_zip` | 压缩/解压流 | ZipInputStream 解压压缩包、压缩文件 |
-| `io综合练习` | IO 综合案例 | 网络爬虫 + 正则表达式生成假数据等 |
+| `io_practice` | IO 综合案例 | 网络爬虫 + 正则表达式生成假数据等 |
 | `commons_io` | 第三方工具库 | commons-io 和 hutool 的基本使用 |
-| `异常` | 异常处理 | 自定义异常 AgeOutBoundsException、NameFormatException 等 |
-| `多线程` | 多线程基础 | 三种实现方式（Thread / Runnable / Callable）、常用接口，笔记见 [线程的常用接口.md](src/多线程/线程的常用接口.md) |
-| `多线程02` | 同步和锁 | 线程安全问题的产生与解决 |
-| `多线程03_生产者消费者` | 生产者消费者模式 | 等待唤醒机制（Desk / cook / foodie） |
-| `学习_方法引用01` | 方法引用 | 方法引用的各种形式与练习 |
+| `exception` | 异常处理 | 自定义异常 AgeOutBoundsException、NameFormatException 等 |
+| `thread` | 多线程基础 | 三种实现方式（Thread / Runnable / Callable）、常用接口，笔记见 [线程的常用接口.md](src/thread/线程的常用接口.md) |
+| `thread02` | 同步和锁 | 线程安全问题的产生与解决 |
+| `thread03_producer_consumer` | 生产者消费者模式 | 等待唤醒机制（Desk / cook / foodie） |
+| `method_reference_01` | 方法引用 | 方法引用的各种形式与练习 |
 
 ## 环境
 

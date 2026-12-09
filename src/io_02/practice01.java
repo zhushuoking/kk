@@ -6,7 +6,7 @@ import java.util.Collections;
 import java.util.Comparator;
 
 /*把洛神赋的乱序给排序为正确的段落*/
-public class practice01 {
+public class practice01_sort_luoshenfu {
     static void main(String[] args) throws IOException {
         //读取数据
         BufferedReader br = new BufferedReader(new FileReader("C:\\Users\\48639\\Desktop\\洛神赋.txt"));

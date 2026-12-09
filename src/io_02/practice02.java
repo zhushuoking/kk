@@ -11,7 +11,7 @@ import java.io.*;
 *   第三次运行控制台输出:欢迎使用本软件,第3次免费
 *   第四次运行控制台输出:本软件只能免费使用3次,欢迎注册会员后继续使用
 * */
-public class practice02 {
+public class practice02_run_count {
     static void main(String[] args) throws IOException {
         //1,把次数文件读取到内存中
         int count;

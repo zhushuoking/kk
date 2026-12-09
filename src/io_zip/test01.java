@@ -4,7 +4,7 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 
 /*解压*/
-public class test01 {
+public class test01_unzip {
     public static void main(String[] args) throws IOException {
         File src = new File("D:\\java_code\\a2_test_data.zip");//源文件
         File dest = new File("data_unzip");//目标文件

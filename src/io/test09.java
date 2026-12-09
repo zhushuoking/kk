@@ -7,7 +7,7 @@ import java.io.IOException;
 *
 * 字符流
 * */
-public class test09 {
+public class test09_filereader {
     public static void main(String[] args) throws IOException {
         FileReader fr = null;
         fr = new FileReader("a.txt");

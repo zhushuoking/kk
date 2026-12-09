@@ -15,7 +15,7 @@ import java.util.HashMap;
 *         2,写数据
 *         3,释放资源
 * */
-public class test01 {
+public class test01_fileoutputstream {
     public static void main(String[] args) throws IOException {
 
         //1:创建对象

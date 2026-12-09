@@ -4,7 +4,7 @@ import java.io.*;
 import java.util.ArrayList;
 
 //修改文件中的数据
-public class practice03 {
+public class practice03_sort_filedata {
     public static void main(String[] args) throws IOException {
         /*文本文件中有一下数据:
         * 2-1-9-4-7-8

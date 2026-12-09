@@ -15,7 +15,7 @@ import java.nio.charset.StandardCharsets;
 * 续写:
 * 在创建文件输出流对象的时候("a.txt",true),后面一个参数改为true即可实现续写,也就是不会删除原有内容,而是继续写入
 * */
-public class test03 {
+public class test03_newline_append {
     public static void main(String[] args) throws IOException {
         //换行写
         FileOutputStream fos = new FileOutputStream("a.txt",true);

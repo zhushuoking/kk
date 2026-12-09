@@ -3,7 +3,7 @@ package io_02;
 import java.io.*;
 
 /*字节缓冲流拷贝文件*/
-public class test01 {
+public class test01_byte_buffer_copy {
     public static void main(String[] args) throws IOException {
         /*利用字节缓冲流去拷贝文件
         * 字节缓存流的构造方法:

@@ -3,7 +3,7 @@ package io;
 import java.io.*;
 
 /*文件的解密和加密*/
-public class practice02 {
+public class practice02_encrypt_decrypt {
     static void main(String[] args) throws IOException {
         //^ :异或符号  1^1=0  1^0=1  0^0=0
         //如果符号的两边为数字，转换为二进制进行异或运算
