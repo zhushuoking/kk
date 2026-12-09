@@ -3,7 +3,7 @@ import java.io.*;
 
 
 /*字符缓冲流*/
-public class test02_char_buffer {
+public class test02 {
     static void main(String[] args) throws IOException {
         /*字符缓冲输入流:
         * 构造方法:

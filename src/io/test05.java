@@ -4,7 +4,7 @@ import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 
-public class test05_read_loop {
+public class test05 {
     public static void main(String[] args) throws IOException {
         /*
         字节输入流循环读取

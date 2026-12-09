@@ -5,7 +5,7 @@ import java.io.*;
 *
 * 字符流:.....
 * */
-public class practice_copydir {
+public class practice {
     /*需求: 拷贝一个文件夹,考虑子文件夹*/
     static void main(String[] args) throws IOException {
 

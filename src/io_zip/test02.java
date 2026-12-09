@@ -4,7 +4,7 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
 
 /*压缩*/
-public class test02_zip {
+public class test02 {
     public static void main(String[] args) throws IOException {
         File src = new File("D:\\test.txt");
         File dest = new File("D:\\");

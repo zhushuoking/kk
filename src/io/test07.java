@@ -4,7 +4,7 @@ import java.io.FileNotFoundException;
 import java.io.IOException;
 
 /*提升拷贝的读取速度*/
-public class test07_read_buffer {
+public class test07 {
     public static void main(String[] args) throws IOException {
         /*
         * public int read(byte[] buffer) 从输入流中读取一定数量的字节，并将其存储在缓冲区数组中
